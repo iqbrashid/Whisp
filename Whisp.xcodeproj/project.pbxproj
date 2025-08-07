@@ -6,6 +6,29 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F352516C2E1DE33F003F03C4 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F352516B2E1DE335003F03C4 /* LocationManager.swift */; };
+		F35251702E1DE3A8003F03C4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F352516F2E1DE3A8003F03C4 /* ContentView.swift */; };
+		F35251742E1ED608003F03C4 /* AddItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F35251732E1ED5FF003F03C4 /* AddItemsView.swift */; };
+		F35251762E1F26A1003F03C4 /* FoodLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F35251752E1F2698003F03C4 /* FoodLabel.swift */; };
+		F35251782E1F2F05003F03C4 /* GroceryItemRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F35251772E1F2EF8003F03C4 /* GroceryItemRow.swift */; };
+		F3DE21302E25C89C0039F499 /* DocumentScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE212F2E25C8920039F499 /* DocumentScannerView.swift */; };
+		F3DE216A2E26EBE10039F499 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE21692E26EBDD0039F499 /* Store.swift */; };
+		F3DE216E2E26EC500039F499 /* ReceiptAssignmentHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE216D2E26EC4D0039F499 /* ReceiptAssignmentHelper.swift */; };
+		F3DE21702E270DD10039F499 /* OCRParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE216F2E270DC80039F499 /* OCRParser.swift */; };
+		F3DE21722E270DF00039F499 /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE21712E270DE90039F499 /* StoreManager.swift */; };
+		F3DE21742E271B990039F499 /* StoreListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE21732E271B930039F499 /* StoreListView.swift */; };
+		F3DE21762E271BF00039F499 /* PurchaseHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE21752E271BE00039F499 /* PurchaseHistoryView.swift */; };
+		F3DE217D2E2725040039F499 /* NominationPlace.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE217C2E2724F80039F499 /* NominationPlace.swift */; };
+		F3DE217F2E272C5C0039F499 /* ManualAddSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE217E2E272C4E0039F499 /* ManualAddSheet.swift */; };
+		F3DE21812E283CE90039F499 /* PurchaseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE21802E283CDD0039F499 /* PurchaseListView.swift */; };
+		F3DE21872E2D69FC0039F499 /* NearbyStoresFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE21862E2D69E90039F499 /* NearbyStoresFetcher.swift */; };
+		F3DE218A2E2DE3A40039F499 /* RemindersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE21892E2DE39A0039F499 /* RemindersView.swift */; };
+		F3DE218C2E2DE8470039F499 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE218B2E2DE83C0039F499 /* AppDelegate.swift */; };
+		F3DE218E2E2F07D10039F499 /* NotificationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE218D2E2F07C50039F499 /* NotificationDelegate.swift */; };
+		F3DE21902E2F24570039F499 /* WhispApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DE218F2E2F244B0039F499 /* WhispApp.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		F352513E2E1DCD58003F03C4 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +50,26 @@
 		F352512F2E1DCD56003F03C4 /* Whisp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Whisp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F352513D2E1DCD58003F03C4 /* WhispTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WhispTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F35251472E1DCD58003F03C4 /* WhispUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WhispUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F352516B2E1DE335003F03C4 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		F352516F2E1DE3A8003F03C4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F35251732E1ED5FF003F03C4 /* AddItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddItemsView.swift; sourceTree = "<group>"; };
+		F35251752E1F2698003F03C4 /* FoodLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodLabel.swift; sourceTree = "<group>"; };
+		F35251772E1F2EF8003F03C4 /* GroceryItemRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryItemRow.swift; sourceTree = "<group>"; };
+		F3DE212F2E25C8920039F499 /* DocumentScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentScannerView.swift; sourceTree = "<group>"; };
+		F3DE21692E26EBDD0039F499 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		F3DE216D2E26EC4D0039F499 /* ReceiptAssignmentHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptAssignmentHelper.swift; sourceTree = "<group>"; };
+		F3DE216F2E270DC80039F499 /* OCRParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRParser.swift; sourceTree = "<group>"; };
+		F3DE21712E270DE90039F499 /* StoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
+		F3DE21732E271B930039F499 /* StoreListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreListView.swift; sourceTree = "<group>"; };
+		F3DE21752E271BE00039F499 /* PurchaseHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseHistoryView.swift; sourceTree = "<group>"; };
+		F3DE217C2E2724F80039F499 /* NominationPlace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NominationPlace.swift; sourceTree = "<group>"; };
+		F3DE217E2E272C4E0039F499 /* ManualAddSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualAddSheet.swift; sourceTree = "<group>"; };
+		F3DE21802E283CDD0039F499 /* PurchaseListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseListView.swift; sourceTree = "<group>"; };
+		F3DE21862E2D69E90039F499 /* NearbyStoresFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyStoresFetcher.swift; sourceTree = "<group>"; };
+		F3DE21892E2DE39A0039F499 /* RemindersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemindersView.swift; sourceTree = "<group>"; };
+		F3DE218B2E2DE83C0039F499 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F3DE218D2E2F07C50039F499 /* NotificationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationDelegate.swift; sourceTree = "<group>"; };
+		F3DE218F2E2F244B0039F499 /* WhispApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhispApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +118,26 @@
 		F35251262E1DCD56003F03C4 = {
 			isa = PBXGroup;
 			children = (
+				F3DE218F2E2F244B0039F499 /* WhispApp.swift */,
+				F3DE217C2E2724F80039F499 /* NominationPlace.swift */,
+				F3DE216F2E270DC80039F499 /* OCRParser.swift */,
+				F3DE21712E270DE90039F499 /* StoreManager.swift */,
+				F3DE218D2E2F07C50039F499 /* NotificationDelegate.swift */,
+				F3DE21892E2DE39A0039F499 /* RemindersView.swift */,
+				F3DE216D2E26EC4D0039F499 /* ReceiptAssignmentHelper.swift */,
+				F3DE21692E26EBDD0039F499 /* Store.swift */,
+				F3DE21862E2D69E90039F499 /* NearbyStoresFetcher.swift */,
+				F35251752E1F2698003F03C4 /* FoodLabel.swift */,
+				F3DE212F2E25C8920039F499 /* DocumentScannerView.swift */,
+				F352516B2E1DE335003F03C4 /* LocationManager.swift */,
+				F352516F2E1DE3A8003F03C4 /* ContentView.swift */,
+				F3DE218B2E2DE83C0039F499 /* AppDelegate.swift */,
+				F3DE217E2E272C4E0039F499 /* ManualAddSheet.swift */,
+				F3DE21732E271B930039F499 /* StoreListView.swift */,
+				F3DE21752E271BE00039F499 /* PurchaseHistoryView.swift */,
+				F3DE21802E283CDD0039F499 /* PurchaseListView.swift */,
+				F35251732E1ED5FF003F03C4 /* AddItemsView.swift */,
+				F35251772E1F2EF8003F03C4 /* GroceryItemRow.swift */,
 				F35251312E1DCD56003F03C4 /* Whisp */,
 				F35251402E1DCD58003F03C4 /* WhispTests */,
 				F352514A2E1DCD58003F03C4 /* WhispUITests */,
@@ -236,6 +299,26 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F3DE21302E25C89C0039F499 /* DocumentScannerView.swift in Sources */,
+				F3DE216E2E26EC500039F499 /* ReceiptAssignmentHelper.swift in Sources */,
+				F3DE21742E271B990039F499 /* StoreListView.swift in Sources */,
+				F3DE21812E283CE90039F499 /* PurchaseListView.swift in Sources */,
+				F3DE218E2E2F07D10039F499 /* NotificationDelegate.swift in Sources */,
+				F35251702E1DE3A8003F03C4 /* ContentView.swift in Sources */,
+				F3DE21762E271BF00039F499 /* PurchaseHistoryView.swift in Sources */,
+				F3DE21902E2F24570039F499 /* WhispApp.swift in Sources */,
+				F3DE217F2E272C5C0039F499 /* ManualAddSheet.swift in Sources */,
+				F3DE218A2E2DE3A40039F499 /* RemindersView.swift in Sources */,
+				F3DE218C2E2DE8470039F499 /* AppDelegate.swift in Sources */,
+				F3DE21722E270DF00039F499 /* StoreManager.swift in Sources */,
+				F3DE21702E270DD10039F499 /* OCRParser.swift in Sources */,
+				F352516C2E1DE33F003F03C4 /* LocationManager.swift in Sources */,
+				F3DE216A2E26EBE10039F499 /* Store.swift in Sources */,
+				F35251742E1ED608003F03C4 /* AddItemsView.swift in Sources */,
+				F35251762E1F26A1003F03C4 /* FoodLabel.swift in Sources */,
+				F3DE21872E2D69FC0039F499 /* NearbyStoresFetcher.swift in Sources */,
+				F35251782E1F2F05003F03C4 /* GroceryItemRow.swift in Sources */,
+				F3DE217D2E2725040039F499 /* NominationPlace.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -397,6 +480,9 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Info.plist\n";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Whisp uses camera to scan grocery receipts.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Whisp uses your location to find nearby grocery stores.\n\n\n\n\n";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -436,6 +522,9 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Info.plist\n";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Whisp uses camera to scan grocery receipts.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Whisp uses your location to find nearby grocery stores.\n\n\n\n\n";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
